@@ -1,3 +1,5 @@
+
+
 # egg-route-decorator
 
 [![NPM version][npm-image]][npm-url]
@@ -38,7 +40,7 @@ exports.routeDecorator = {
   package: 'egg-route-decorator',
 };
 ```
-- Edit your own configurations in `conif/config.{env}.js`
+- Edit your own configurations in `config/config.{env}.js`
 ```js
 exports.routeDecorator = {
 };
